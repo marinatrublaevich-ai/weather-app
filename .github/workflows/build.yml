@@ -16,9 +16,11 @@ jobs:
         run: |
           pip install --user --upgrade buildozer cython virtualenv
           echo "$HOME/.local/bin" >> $GITHUB_PATH
-      - name: Clear Buildozer Cache
+      - name: Clean previous builds
         run: |
           rm -rf ~/.buildozer
+          rm -rf .buildozer
+          rm -rf bin
       - name: Build with Buildozer
         run: |
           buildozer -v android debug
