@@ -10,7 +10,8 @@ orientation = portrait
 fullscreen = 0
 android.permissions = INTERNET
 
-# ИСПОЛЬЗУЕМ СТАБИЛЬНЫЕ ВЕРСИИ
+# БЛОКИРУЕМ ГЛУПЫЕ ОБНОВЛЕНИЯ
+android.skip_update = True
 android.api = 33
 android.minapi = 21
 android.build_tools_version = 33.0.2
