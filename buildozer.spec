@@ -9,9 +9,11 @@ requirements = python3,kivy,requests
 orientation = portrait
 fullscreen = 0
 android.permissions = INTERNET
-android.archs = arm64-v8a
-android.accept_sdk_license = True
-android.api = 31
+
+# САМЫЕ СТАБИЛЬНЫЕ ВЕРСИИ (БЕЗ ПРЕВЬЮ-ВЕРСИЙ)
+android.api = 30
 android.minapi = 21
-android.build_tools_version = 31.0.0
+android.build_tools_version = 30.0.3
 android.ndk = 25b
+android.accept_sdk_license = True
+android.archs = arm64-v8a
